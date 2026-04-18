@@ -1,0 +1,4 @@
+C:\Users\marce\OneDrive\Pulpit\Pjatk\APBD\APBD_Linq\APBD_Linq\obj\Debug\net9.0\APBD_Linq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marce\OneDrive\Pulpit\Pjatk\APBD\APBD_Linq\APBD_Linq\obj\Debug\net9.0\APBD_Linq.AssemblyInfoInputs.cache
+C:\Users\marce\OneDrive\Pulpit\Pjatk\APBD\APBD_Linq\APBD_Linq\obj\Debug\net9.0\APBD_Linq.AssemblyInfo.cs
+C:\Users\marce\OneDrive\Pulpit\Pjatk\APBD\APBD_Linq\APBD_Linq\obj\Debug\net9.0\APBD_Linq.csproj.CoreCompileInputs.cache

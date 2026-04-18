@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Content Include="LinqConsoleLab.PL\.idea\.idea.LinqConsoleLab.dir\.idea\.gitignore" />
+      <Content Include="LinqConsoleLab.PL\.idea\.idea.LinqConsoleLab.dir\.idea\.name" />
+      <Content Include="LinqConsoleLab.PL\.idea\.idea.LinqConsoleLab.dir\.idea\dictionaries\pgago.xml" />
+      <Content Include="LinqConsoleLab.PL\.idea\.idea.LinqConsoleLab.dir\.idea\encodings.xml" />
+      <Content Include="LinqConsoleLab.PL\.idea\.idea.LinqConsoleLab.dir\.idea\indexLayout.xml" />
+      <Content Include="LinqConsoleLab.PL\.idea\.idea.LinqConsoleLab.dir\.idea\projectSettingsUpdater.xml" />
+      <Content Include="LinqConsoleLab.PL\.idea\.idea.LinqConsoleLab.dir\.idea\vcs.xml" />
+      <Content Include="LinqConsoleLab.PL\.idea\.idea.LinqConsoleLab.dir\.idea\workspace.xml" />
+      <Content Include="LinqConsoleLab.PL\LinqConsoleLab.PL.csproj" />
+    </ItemGroup>
+
+</Project>
