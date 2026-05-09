@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "342lq2vpSeQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\marce\\OneDrive\\Pulpit\\Pjatk\\APBD\\ASP_Training\\ASP_Training\\ASP_Training.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\marce\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.15\\microsoft.aspnetcore.openapi.9.0.15.nupkg.sha512",
+    "C:\\Users\\marce\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
